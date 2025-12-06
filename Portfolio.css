@@ -1,0 +1,86 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    background-color: aliceblue;
+}
+body{
+    padding: 0.8% 0%;
+}
+.namra{
+    padding: 0px 10%;
+    margin: 0px;
+
+}
+.description{
+    padding: 0% 31px;
+    margin: 0%;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: flex-start;
+}
+a{
+    text-decoration: none;
+    color: black;
+    padding: 0px 40px;
+}
+.nav-right{
+    position: absolute;
+    left: 55%;
+}
+.photo{
+    border-radius: 100%;
+    border: 2px solid black;
+    height: 130px;
+    width: 130px;
+    left: 10%;
+}
+.photo1{
+    padding: 40px 50px;
+}
+main{
+    display: flex;
+    justify-content: start;
+}
+.bio{
+    padding: 40px 25px;
+}
+h1{
+    padding: 0px 0px;
+}
+p{
+    padding: 20px 0px;
+    justify-content: space-evenly;
+
+}
+button{
+    padding: 8px;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    
+}
+.blue{
+    background-color: rgb(80, 80, 252);
+    border: rgb(80, 80, 252);
+    color: white;
+}
+#about{
+    padding: 40px 40px;
+}
+.aboutp{
+    font-size: 20px;
+}
+#project{
+    padding: 40px 40px;
+}
+#Skills{
+    padding: 40px 40px;
+}
+#contact{
+    padding: 40px 40px;
+}
+.emaillogopadding{
+    padding: 0px;
+}
